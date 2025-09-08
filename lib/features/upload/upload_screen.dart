@@ -118,6 +118,6 @@ class _UploadScreenState extends State<UploadScreen> {
           }
         });
     await LocalHelper.cacheData(LocalHelper.kImage, imagePath);
-    if (mounted) Navigator.pop(context);
+    //if (mounted) Navigator.pop(context);
   }
 }
